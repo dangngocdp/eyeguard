@@ -25,55 +25,57 @@ uses-permission#android.permission.POST_NOTIFICATIONS
 ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:6:5-77
 	android:name
 		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:6:22-74
-uses-permission#android.permission.USE_FULL_SCREEN_INTENT
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:7:5-81
-	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:7:22-78
 uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:5-89
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:7:5-89
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:22-86
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:7:22-86
 application
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:5-24:19
-INJECTED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:5-24:19
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:5-24:19
+INJECTED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:5-24:19
 	android:extractNativeLibs
 		INJECTED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml
 	android:label
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:45-70
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:45-70
 	android:allowBackup
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:18-44
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:18-44
 	android:theme
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:71-102
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:8:71-102
 activity#com.eyeguard.app.MainActivity
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:10:9-15:20
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:9-14:20
 	android:exported
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:10:48-71
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:48-71
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:10:19-47
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:9:19-47
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:11:13-14:29
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:10:13-13:29
 action#android.intent.action.MAIN
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:12:17-69
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:11:17-69
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:12:25-66
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:11:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:13:17-77
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:12:17-77
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:13:27-74
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:12:27-74
 service#com.eyeguard.app.EyeGuardService
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:9-18:19
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:15:9-17:19
 	android:exported
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:50-74
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:15:50-74
 	android:foregroundServiceType
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:75-117
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:15:75-117
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:18-49
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:15:18-49
 property
-ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:17:13-119
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:13-119
 	android:value
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:17:83-116
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:83-116
 	android:name
-		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:17:23-82
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:16:23-82
+receiver#com.eyeguard.app.AlarmReceiver
+ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:18:9-76
+	android:exported
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:18:49-73
+	android:name
+		ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:18:19-48
 receiver#com.eyeguard.app.BootReceiver
 ADDED from /workspaces/eyeguard/app/src/main/AndroidManifest.xml:19:9-23:20
 	android:exported
